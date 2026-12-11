@@ -1,0 +1,8 @@
+build/
+**/build/
+*.o
+*.so
+*.out
+*.ncu-rep
+*.nsys-rep
+.vscode/
